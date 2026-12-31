@@ -1,0 +1,9 @@
+version: 1.2.3
+files:
+  - url: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.3/LesChroniquesDuSaintDoliprane-Linux.AppImage
+    sha512: jFbm2WpQdkb8Ki2Qs0fNdle2VEbSPnewl0LhvlZorhGmJ1t9SU9f1QMe8cpcJ4i+JHW8WqfFdfO5ygPTiapk4g==
+    size: 212388802
+    blockMapSize: 221638
+path: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.3/LesChroniquesDuSaintDoliprane-Linux.AppImage
+sha512: jFbm2WpQdkb8Ki2Qs0fNdle2VEbSPnewl0LhvlZorhGmJ1t9SU9f1QMe8cpcJ4i+JHW8WqfFdfO5ygPTiapk4g==
+releaseDate: '2026-12-31T10:05:43.742Z'

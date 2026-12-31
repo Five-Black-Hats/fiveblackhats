@@ -1,0 +1,8 @@
+version: 1.2.3
+files:
+  - url: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.3/LesChroniquesDuSaintDoliprane-Installeur-1.2.3.exe
+    sha512: wJi9KchUQh9U29EehnXBzk+Kav4qOuL01P0SjoxAazaAU8XUPzasRy33K49x5lUJk0EVHPR1tFZZz5uOCEnSPQ==
+    size: 208109159
+path: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.3/LesChroniquesDuSaintDoliprane-Installeur-1.2.3.exe
+sha512: wJi9KchUQh9U29EehnXBzk+Kav4qOuL01P0SjoxAazaAU8XUPzasRy33K49x5lUJk0EVHPR1tFZZz5uOCEnSPQ==
+releaseDate: '2026-12-31T10:07:01.123Z'
