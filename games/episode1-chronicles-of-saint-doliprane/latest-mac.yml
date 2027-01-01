@@ -1,0 +1,8 @@
+version: 1.2.4
+files:
+  - url: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.4/LesChroniquesDuSaintDoliprane-macOS-1.2.4.dmg
+    sha512: eeJAQqeF1hRBOIsG8vEIGBuf3kdnbB5lzsAW5GlSg0fCIV5gSZ+fpiW3up4PEN6kjbt8mQcOgzPwSbyBqBdfWQ==
+    size: 318755320
+path: https://github.com/Five-Black-Hats/fiveblackhats/releases/download/episode1-chronicles-of-saint-doliprane-v1.2.4/LesChroniquesDuSaintDoliprane-macOS-1.2.4.dmg
+sha512: eeJAQqeF1hRBOIsG8vEIGBuf3kdnbB5lzsAW5GlSg0fCIV5gSZ+fpiW3up4PEN6kjbt8mQcOgzPwSbyBqBdfWQ==
+releaseDate: '2026-12-31T16:53:04.571Z'

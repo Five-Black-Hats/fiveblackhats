@@ -1,0 +1,9 @@
+{
+  "version": "1.0.5",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVFlOTFBneEIzQjFTR3dZMG8wd1luT3h2alJEaU9GeTVodWczamxGalFlRkttUStNRGE0Y1ZoMUhTTnNSbjJPWmFCOVRNSlZpdHp2NjhKUG5zdHhoNHRlQWJYMGt1TGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQwMTYwCWZpbGU6Rml2ZSBCbGFjayBIYXRzIEluc3RhbGxlcl8xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKelEzKzZPSXFwOWlHM0FWSUZIMjJoaW40U2tEVE8zT01PcnZML3EvYTFwbm9kNFliSHlpNGhFb3dzZFJNQnRFWHpPMFNHMHRrd09Cd1RiaHA1ZjZwQ1E9PQo=",
+      "url": "https://github.com/Five-Black-Hats/fiveblackhats/releases/download/installer-v1.0.5/FiveBlackHats-Installer.exe"
+    }
+  }
+}
